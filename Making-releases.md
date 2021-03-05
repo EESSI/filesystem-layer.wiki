@@ -7,3 +7,5 @@ git pull
 git tag -m "filesystem-layer release v1.2.3" v1.2.3
 git push --follow-tags
 ```
+
+The Github action will also automatically update the "latest" tag/release, which can be used for easily obtaining the latest version of the configuration packages.
