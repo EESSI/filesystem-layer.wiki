@@ -8,6 +8,8 @@
 
 * notes: 
   * used by Compute Canada
+    * docs for clients: https://docs.computecanada.ca/wiki/CVMFS
+    * technical docs: https://github.com/ComputeCanada/CVMFS/wiki/technical-documentation
   * good contacts with developers
     * attending CernVM-FS coordination meetings
 
