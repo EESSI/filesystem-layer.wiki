@@ -2,7 +2,7 @@ In order to build new `cvmfs-config-eessi` client packages, a new version of `fi
 
 The tag can be created and pushed as follows:
 ```
-git checkout master
+git checkout main
 git pull
 git tag -m "filesystem-layer release v1.2.3" v1.2.3
 git push --follow-tags
